@@ -1,6 +1,6 @@
 # Latch
 
-Recipe for a receiving agent. Not an app. Not Afterglow.
+Recipe for a receiving agent. Not an app.
 
 Install OpenWhispr. Take the human’s Groq key (BYOK). Set `whisper-large-v3-turbo` plus a Llama cleanup pass. Verify hold-to-talk pastes at the cursor. Stop.
 
